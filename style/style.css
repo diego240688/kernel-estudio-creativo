@@ -13,43 +13,65 @@
 
     /*==============================================
                     COLORES
+        (paleta basada en la identidad de marca
+         Kernel: azul primario + acento púrpura)
     ==============================================*/
 
-    --primary:#0d6efd;
-    --primary-dark:#0b5ed7;
+    --primary:#0b57d0;
+    --primary-dark:#083f9e;
 
-    --secondary:#6c757d;
+    --accent:#6c4fe0;
+    --accent-dark:#5539c4;
 
-    --dark:#212529;
+    --secondary:#667085;
 
-    --gray:#6c757d;
+    --dark:#14213d;
+
+    --gray:#667085;
 
     --light:#f8f9fa;
 
     --white:#ffffff;
 
-    --border:#e9ecef;
---footer-bg:#374151;
+    --border:#e7e9f5;
+--footer-bg:#101b3d;
+
+    /*==============================================
+            OVERRIDE VARIABLES DE BOOTSTRAP
+        (para que text-primary, bg-primary-subtle,
+         btn-outline-primary, links, etc. usen la
+         paleta de marca sin tocar el HTML)
+    ==============================================*/
+
+    --bs-primary:#0b57d0;
+    --bs-primary-rgb:11,87,208;
+    --bs-primary-text-emphasis:#083f9e;
+    --bs-primary-bg-subtle:#e6edfb;
+    --bs-primary-border-subtle:#b9cdf5;
+    --bs-link-color:#0b57d0;
+    --bs-link-color-rgb:11,87,208;
+    --bs-link-hover-color:#083f9e;
+    --bs-link-hover-color-rgb:8,63,158;
 
 
     /*==============================================
                     FONDOS
     ==============================================*/
 
-    --bg-light:#f8f9fc;
+    --bg-light:#f7f6fe;
 
-    --bg-gradient:linear-gradient(135deg,#f8fbff,#eef5ff);
+    --bg-gradient:linear-gradient(135deg,#ffffff 0%,#f3f0ff 55%,#e6ddfb 100%);
 
-    --bg-cta:linear-gradient(135deg,#0d6efd,#3b82f6);
+    --bg-cta:linear-gradient(135deg,#0b57d0,#6c4fe0);
 
 
     /*==============================================
                     SOMBRAS
     ==============================================*/
 
-    --shadow:0 10px 30px rgba(0,0,0,.08);
+    --shadow:0 10px 30px rgba(11,87,208,.08);
 
-    --shadow-hover:0 20px 40px rgba(13,110,253,.15);
+    --shadow-hover:0 20px 40px rgba(11,87,208,.18);
 
 
     /*==============================================
@@ -385,6 +407,22 @@ section img{
 }
 
 /*==================================================
+        TEXTO EN DEGRADÉ (identidad de marca)
+==================================================*/
+
+.text-gradient{
+
+    background:linear-gradient(135deg,var(--primary),var(--accent));
+
+    -webkit-background-clip:text;
+
+    background-clip:text;
+
+    color:transparent;
+
+}
+
+/*==================================================
                 BENEFICIOS HERO
 ==================================================*/
 
@@ -511,7 +549,7 @@ section img{
     background:linear-gradient(
         90deg,
         var(--primary),
-        #5da9ff
+        var(--accent)
     );
 
     transform:scaleX(0);
@@ -577,6 +615,22 @@ section img{
     color:var(--primary);
 
     transition:.35s;
+
+}
+
+/* Variante púrpura (segundo color de marca) */
+
+.service-icon--accent{
+
+    background:linear-gradient(135deg,#f1ecff,#ffffff);
+
+    box-shadow:0 10px 25px rgba(108,79,224,.15);
+
+}
+
+.service-icon--accent i{
+
+    color:var(--accent);
 
 }
 
@@ -821,15 +875,35 @@ section img{
 
 #trabajos img{
 
+    display:block;
+
+}
+
+/*------------------------------
+        CARD (botón)
+------------------------------*/
+
+.trabajo-card{
+
+    display:block;
+
     width:100%;
 
-    height:280px;
+    padding:0;
 
-    object-fit:cover;
+    border:none;
 
-    border-radius:var(--radius-lg);
+    background:none;
+
+    font:inherit;
+
+    text-align:left;
+
+    color:inherit;
 
     cursor:pointer;
+
+    border-radius:var(--radius-lg);
 
     box-shadow:var(--shadow);
 
@@ -837,11 +911,200 @@ section img{
 
 }
 
-#trabajos img:hover{
+.trabajo-card:hover,
+.trabajo-card:focus-visible{
 
-    transform:scale(1.05);
+    transform:translateY(-8px);
 
     box-shadow:var(--shadow-hover);
+
+}
+
+.trabajo-card:focus-visible{
+
+    outline:3px solid var(--primary);
+
+    outline-offset:3px;
+
+}
+
+/*------------------------------
+        IMAGEN + OVERLAY
+------------------------------*/
+
+.trabajo-card-img{
+
+    position:relative;
+
+    overflow:hidden;
+
+    border-radius:var(--radius-lg);
+
+}
+
+.trabajo-card-img img{
+
+    width:100%;
+
+    height:280px;
+
+    object-fit:cover;
+
+    transition:transform .6s ease;
+
+}
+
+.trabajo-card:hover .trabajo-card-img img,
+.trabajo-card:focus-visible .trabajo-card-img img{
+
+    transform:scale(1.08);
+
+}
+
+.trabajo-overlay{
+
+    position:absolute;
+
+    inset:0;
+
+    display:flex;
+
+    flex-direction:column;
+
+    justify-content:flex-end;
+
+    padding:20px;
+
+    background:linear-gradient(
+        180deg,
+        rgba(16,27,61,0) 40%,
+        rgba(16,27,61,.85) 100%
+    );
+
+}
+
+.trabajo-category{
+
+    display:inline-flex;
+
+    align-items:center;
+
+    gap:6px;
+
+    align-self:flex-start;
+
+    background:rgba(255,255,255,.18);
+
+    backdrop-filter:blur(6px);
+
+    color:#fff;
+
+    font-size:.72rem;
+
+    font-weight:600;
+
+    text-transform:uppercase;
+
+    letter-spacing:.5px;
+
+    padding:5px 12px;
+
+    border-radius:var(--radius-pill);
+
+    margin-bottom:10px;
+
+}
+
+.trabajo-title{
+
+    display:block;
+
+    color:#fff;
+
+    font-size:1.1rem;
+
+    font-weight:700;
+
+    line-height:1.3;
+
+}
+
+.trabajo-view{
+
+    display:inline-flex;
+
+    align-items:center;
+
+    gap:6px;
+
+    margin-top:8px;
+
+    color:#fff;
+
+    font-size:.85rem;
+
+    font-weight:600;
+
+    opacity:0;
+
+    transform:translateY(6px);
+
+    transition:var(--transition);
+
+}
+
+.trabajo-card:hover .trabajo-view,
+.trabajo-card:focus-visible .trabajo-view{
+
+    opacity:.95;
+
+    transform:translateY(0);
+
+}
+
+/*------------------------------
+    MODAL - VISTA AMPLIADA
+------------------------------*/
+
+.trabajo-modal-content{
+
+    border:none;
+
+    border-radius:var(--radius-lg);
+
+    overflow:hidden;
+
+    box-shadow:var(--shadow-hover);
+
+}
+
+.trabajo-modal-content .modal-header{
+
+    padding:24px 24px 0;
+
+}
+
+.trabajo-modal-content .modal-body img{
+
+    max-height:70vh;
+
+    object-fit:cover;
+
+}
+
+.trabajo-modal-category{
+
+    display:inline-block;
+
+    color:var(--accent);
+
+    font-size:.78rem;
+
+    font-weight:700;
+
+    text-transform:uppercase;
+
+    letter-spacing:.5px;
 
 }
 
@@ -1215,7 +1478,7 @@ section img{
 
     }
 
-    #trabajos img{
+    .trabajo-card-img img{
 
         height:240px;
 
