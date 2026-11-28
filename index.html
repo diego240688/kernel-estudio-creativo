@@ -13,7 +13,7 @@
 
     <meta http-equiv="X-UA-Compatible" content="IE=edge">
 
-    <meta name="theme-color" content="#0d6efd">
+    <meta name="theme-color" content="#0b57d0">
 
     <!--==============================================
                         SEO
@@ -25,13 +25,13 @@
         content="Kernel Estudio Creativo diseña y fabrica productos personalizados para emprendedores, empresas y eventos. Descubrí nuestros trabajos y hacé realidad tu proyecto.">
 
     <meta name="keywords"
-        content="productos personalizados, sublimación, impresión, diseño gráfico, Cricut, regalos personalizados, empresas, emprendedores, cursos">
+        content="productos personalizados, sublimación, impresión, diseño gráfico, Cricut, regalos personalizados, empresas, emprendedores, agenda">
 
     <meta name="author" content="Kernel Estudio Creativo">
 
     <meta name="robots" content="index, follow">
 
-    <link rel="canonical" href="https://tudominio.com/">
+    <link rel="canonical" href="https://kernelestudio.netlify.app/">
 
     <!--==============================================
                     FAVICON
@@ -52,10 +52,10 @@
         content="Diseñamos y fabricamos productos personalizados para empresas, emprendedores y eventos.">
 
     <meta property="og:image"
-        content="https://tudominio.com/assets/img/og-image.jpg">
+        content="https://kernelestudio.netlify.app/assets/img/og-image.jpg">
 
     <meta property="og:url"
-        content="https://tudominio.com/">
+        content="https://kernelestudio.netlify.app/">
 
     <meta property="og:locale"
         content="es_AR">
@@ -73,7 +73,7 @@
         content="Diseño y fabricación de productos personalizados.">
 
     <meta name="twitter:image"
-        content="https://tudominio.com/assets/img/og-image.jpg">
+        content="https://kernelestudio.netlify.app/assets/img/og-image.jpg">
 
     <!--==============================================
                 GOOGLE FONTS
@@ -91,15 +91,15 @@
                     BOOTSTRAP
     ===============================================-->
 
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
-        rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
 
     <!--==============================================
                 BOOTSTRAP ICONS
     ===============================================-->
 
-    <link rel="stylesheet"
-        href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css"
+        integrity="sha384-CK2SzKma4jA5H/MXDUU7i1TqZlCFaD4T01vtyDFvPlD97JQyS+IsSh1nI2EFbpyk" crossorigin="anonymous">
 
     <!--==============================================
                         CSS
@@ -107,8 +107,34 @@
 
     <link rel="stylesheet" href="./style/style.css">
 
+    <!--==============================================
+              DATOS ESTRUCTURADOS (JSON-LD)
+        Para sumar dirección y horarios, pasar de
+        Organization a LocalBusiness con esos datos.
+    ===============================================-->
+
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "Organization",
+        "name": "Kernel Estudio Creativo",
+        "url": "https://kernelestudio.netlify.app/",
+        "logo": "https://kernelestudio.netlify.app/assets/img/logo.webp",
+        "image": "https://kernelestudio.netlify.app/assets/img/og-image.jpg",
+        "description": "Diseño y fabricación de productos personalizados para emprendedores, empresas y eventos.",
+        "telephone": "+5492945907370",
+        "email": "kernelestudiocreativo@gmail.com",
+        "sameAs": [
+            "https://www.instagram.com/kernel.studiocreativo/",
+            "https://www.tiktok.com/@kernel.studiocreativo"
+        ]
+    }
+    </script>
+
 </head>
 <body>
+<a href="#contenido" class="skip-link">Saltar al contenido</a>
+
 <!-- ========================================================= -->
 <!-- HEADER -->
 <!-- ========================================================= -->
@@ -125,7 +151,7 @@
             <a class="navbar-brand d-flex align-items-center" href="./index.html">
 
                 <img
-                    src="./assets/img/logo.webp"
+                    src="./assets/img/logo-sm.webp"
                     alt="Logo de Kernel Estudio Creativo"
                     width="55"
                     height="55"
@@ -168,31 +194,37 @@
 
                     <li class="nav-item">
 
-                        <a class="nav-link active"aria-current="page"href="#inicio">Inicio</a>
+                        <a class="nav-link active" aria-current="page" href="#inicio">Inicio</a>
 
                     </li>
 
                     <li class="nav-item">
 
-                        <a class="nav-link"href="#nosotros">Sobre Nosotros</a>
+                        <a class="nav-link" href="#nosotros">Sobre Nosotros</a>
+
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#agendas">Agendas</a>
+                    </li>
+
+                    <li class="nav-item">
+
+                        <a class="nav-link" href="#trabajos">Trabajos</a>
 
                     </li>
 
                     <li class="nav-item">
 
-                        <a class="nav-link"href="#trabajos">Trabajos</a>
-
+                        <a class="nav-link" href="#contacto">Contacto</a>
                     </li>
-
-                    <li class="nav-item">
-
-                        <a class="nav-link"href="./page/cursos.html">Cursos</a>
-
-                    </li>
-
-                    <li class="nav-item">
-
-                        <a class="nav-link"href="#contacto">Contacto</a>
+                    <li class="nav-item nav-item-cta">
+                        <a
+                            class="btn btn-primary nav-cta"
+                            href="https://miagenda-kernel.netlify.app/"
+                            target="_blank"
+                            rel="noopener noreferrer">
+                            <i class="bi bi-pencil-square me-2" aria-hidden="true"></i>Diseñá tu agenda
+                        </a>
                     </li>
 
                 </ul>
@@ -204,18 +236,18 @@
     </nav>
 
 </header>
-<main>
+<main id="contenido" tabindex="-1">
                     <!-- ========================================
                                             HERO
                         ========================================= -->
 <!-- ========================================================= -->
 <!-- HERO -->
 <!-- ========================================================= -->
-<section id="inicio" class="py-5">
+<section id="inicio">
 
     <div class="container">
 
-        <div class="row align-items-center min-vh-100">
+        <div class="row align-items-center">
 
             <!-- ========================================================= -->
             <!-- Contenido -->
@@ -256,7 +288,7 @@
 
                         <i class="bi bi-envelope me-2"></i>
 
-                        Contáctanos
+                        Contactanos
 
                     </a>
 
@@ -273,9 +305,7 @@
 
                         <i class="bi bi-truck fs-2 text-primary"></i>
 
-                        <h2 class="h6 mt-2 mb-1">
-                            Envíos
-                        </h2>
+                        <strong class="hero-benefit-title">Envíos</strong>
 
                         <small class="text-muted">
                             A todo el país
@@ -288,9 +318,7 @@
 
                         <i class="bi bi-palette fs-2 text-primary"></i>
 
-                        <h2 class="h6 mt-2 mb-1">
-                            Diseño
-                        </h2>
+                        <strong class="hero-benefit-title">Diseño</strong>
 
                         <small class="text-muted">
                             100% personalizado
@@ -303,9 +331,7 @@
 
                         <i class="bi bi-patch-check fs-2 text-primary"></i>
 
-                        <h2 class="h6 mt-2 mb-1">
-                            Calidad
-                        </h2>
+                        <strong class="hero-benefit-title">Calidad</strong>
 
                         <small class="text-muted">
                             Garantizada
@@ -392,9 +418,8 @@
 
                     </p>
 
-                    <a href="#" class="service-link">
-
-                        Saber más
+                    <a href="#contacto" class="service-link">
+                        Consultar
 
                         <i class="bi bi-arrow-right"></i>
 
@@ -446,22 +471,18 @@
 
                     <div class="service-icon service-icon--accent">
 
-                        <i class="bi bi-mortarboard-fill"></i>
+                        <i class="bi bi-calendar-check-fill"></i>
 
                     </div>
 
-                    <h3>Cursos</h3>
-
+                    <h3>Agendas y Cuadernos</h3>
                     <p>
-
-                        Capacitaciones para aprender herramientas,
-                        técnicas y potenciar tu emprendimiento.
-
+                        Agendas y cuadernos con tapa y diseño
+                        a medida, para docentes, empresas
+                        y regalos.
                     </p>
-
-                    <a href="#cursos" class="service-link">
-
-                        Ver cursos
+                    <a href="#agendas" class="service-link">
+                        Ver agendas
 
                         <i class="bi bi-arrow-right"></i>
 
@@ -583,14 +604,6 @@
                     </article>
 
                 </div>
-
-                <!-- Botón -->
-
-                <a href="#contacto" class="btn btn-primary">
-
-                    Contáctanos
-
-                </a>
 
             </div>
 
@@ -714,6 +727,249 @@
 
 </section>     
                         <!-- ========================================================= -->
+<!-- AGENDAS Y CUADERNOS -->
+<!-- App de pedidos: https://miagenda-kernel.netlify.app/ -->
+<!-- ========================================================= -->
+<section id="agendas" class="py-5">
+
+    <div class="container">
+
+        <div class="text-center mb-5">
+
+            <span class="text-primary fw-semibold">
+                AGENDAS Y CUADERNOS
+            </span>
+
+            <h2 class="display-5 fw-bold mt-2">
+                Agendas y cuadernos personalizados
+            </h2>
+
+            <p class="text-muted col-lg-7 mx-auto">
+                Diseñá tu agenda online: elegí el tamaño, el tipo y las secciones
+                interiores, subí tu diseño de tapa y enviá el pedido por WhatsApp.
+                Mirá cómo quedan algunos de nuestros trabajos.
+            </p>
+
+        </div>
+
+        <div class="row g-4 justify-content-center">
+
+            <article class="col-lg-4 col-md-6">
+
+                <div class="video-card">
+
+                    <div class="video-card-media">
+
+                        <video
+                            class="video-card-video"
+                            preload="none"
+                            muted
+                            loop
+                            playsinline
+                            width="480"
+                            height="640"
+                            poster="./assets/img/poster-agenda-docente-quimica.jpg"
+                            aria-label="Video: agenda docente A4 con tapa a todo color">
+                            <source src="./assets/video/agenda-docente-quimica.mp4" type="video/mp4">
+                        </video>
+
+                        <button
+                            type="button"
+                            class="video-play"
+                            aria-label="Reproducir video: Agenda docente A4">
+                            <i class="bi bi-play-fill" aria-hidden="true"></i>
+                        </button>
+
+                    </div>
+
+                    <div class="video-card-body">
+                        <span class="video-card-tag">Docentes</span>
+                        <h3 class="h5">Agenda docente A4</h3>
+                        <p>Tapa a todo color, calendario y planificación semanal y mensual.</p>
+                    </div>
+
+                </div>
+
+            </article>
+
+            <article class="col-lg-4 col-md-6">
+
+                <div class="video-card">
+
+                    <div class="video-card-media">
+
+                        <video
+                            class="video-card-video"
+                            preload="none"
+                            muted
+                            loop
+                            playsinline
+                            width="480"
+                            height="640"
+                            poster="./assets/img/poster-cuaderno-docente-mariposas.jpg"
+                            aria-label="Video: cuaderno docente con tapa floral y letras en foil">
+                            <source src="./assets/video/cuaderno-docente-mariposas.mp4" type="video/mp4">
+                        </video>
+
+                        <button
+                            type="button"
+                            class="video-play"
+                            aria-label="Reproducir video: Cuaderno docente con foil">
+                            <i class="bi bi-play-fill" aria-hidden="true"></i>
+                        </button>
+
+                    </div>
+
+                    <div class="video-card-body">
+                        <span class="video-card-tag">Docentes</span>
+                        <h3 class="h5">Cuaderno docente con foil</h3>
+                        <p>Tapa floral con letras en foil, hojas de asistencia y calificación.</p>
+                    </div>
+
+                </div>
+
+            </article>
+
+            <article class="col-lg-4 col-md-6">
+
+                <div class="video-card">
+
+                    <div class="video-card-media">
+
+                        <video
+                            class="video-card-video"
+                            preload="none"
+                            muted
+                            loop
+                            playsinline
+                            width="480"
+                            height="640"
+                            poster="./assets/img/poster-agenda-ilustrada.jpg"
+                            aria-label="Video: agenda con tapa ilustrada y bolsillo con stickers">
+                            <source src="./assets/video/agenda-ilustrada.mp4" type="video/mp4">
+                        </video>
+
+                        <button
+                            type="button"
+                            class="video-play"
+                            aria-label="Reproducir video: Agenda ilustrada">
+                            <i class="bi bi-play-fill" aria-hidden="true"></i>
+                        </button>
+
+                    </div>
+
+                    <div class="video-card-body">
+                        <span class="video-card-tag">Agendas</span>
+                        <h3 class="h5">Agenda ilustrada</h3>
+                        <p>Tapa ilustrada, calendario mensual, datos personales y bolsillo con stickers.</p>
+                    </div>
+
+                </div>
+
+            </article>
+
+            <article class="col-lg-4 col-md-6">
+
+                <div class="video-card">
+
+                    <div class="video-card-media">
+
+                        <video
+                            class="video-card-video"
+                            preload="none"
+                            muted
+                            loop
+                            playsinline
+                            width="480"
+                            height="640"
+                            poster="./assets/img/poster-agenda-empresas.jpg"
+                            aria-label="Video: agenda corporativa 2026 con funda a juego">
+                            <source src="./assets/video/agenda-empresas.mp4" type="video/mp4">
+                        </video>
+
+                        <button
+                            type="button"
+                            class="video-play"
+                            aria-label="Reproducir video: Agenda 2026 para empresas">
+                            <i class="bi bi-play-fill" aria-hidden="true"></i>
+                        </button>
+
+                    </div>
+
+                    <div class="video-card-body">
+                        <span class="video-card-tag">Empresas</span>
+                        <h3 class="h5">Agenda 2026 para empresas</h3>
+                        <p>Agenda con la identidad de tu marca, anillado dorado y funda a juego.</p>
+                    </div>
+
+                </div>
+
+            </article>
+
+            <article class="col-lg-4 col-md-6">
+
+                <div class="video-card">
+
+                    <div class="video-card-media">
+
+                        <video
+                            class="video-card-video"
+                            preload="none"
+                            muted
+                            loop
+                            playsinline
+                            width="480"
+                            height="640"
+                            poster="./assets/img/poster-cuaderno-tematico.jpg"
+                            aria-label="Video: cuaderno temático con mini libreta y lapicera a juego">
+                            <source src="./assets/video/cuaderno-tematico.mp4" type="video/mp4">
+                        </video>
+
+                        <button
+                            type="button"
+                            class="video-play"
+                            aria-label="Reproducir video: Cuaderno temático">
+                            <i class="bi bi-play-fill" aria-hidden="true"></i>
+                        </button>
+
+                    </div>
+
+                    <div class="video-card-body">
+                        <span class="video-card-tag">Regalos</span>
+                        <h3 class="h5">Cuaderno temático</h3>
+                        <p>Cuaderno con diseño a elección y nombre, con mini libreta y lapicera a juego.</p>
+                    </div>
+
+                </div>
+
+            </article>
+
+        </div>
+
+        <ul class="agenda-facts list-unstyled">
+            <li><i class="bi bi-journal-bookmark" aria-hidden="true"></i> Anillos y tapa dura completa</li>
+            <li><i class="bi bi-clock" aria-hidden="true"></i> Demora: 1 semana</li>
+            <li><i class="bi bi-cash-coin" aria-hidden="true"></i> Se fabrica con seña del 50%</li>
+        </ul>
+
+        <div class="text-center mt-4">
+
+            <a
+                href="https://miagenda-kernel.netlify.app/"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn btn-primary btn-lg px-4">
+                <i class="bi bi-pencil-square me-2"></i>
+                Diseñá tu agenda
+            </a>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- ========================================================= -->
                                         <!-- TRABAJOS REALIZADOS -->
                         <!-- ============================================================== -->
 <section id="trabajos" class="py-5">
@@ -728,7 +984,7 @@
             </span>
 
             <h2 class="display-5 fw-bold mt-2">
-                Algunos de nuestros trabajos
+                Otros trabajos
             </h2>
 
             <p class="text-muted col-lg-7 mx-auto">
@@ -749,27 +1005,27 @@
                     type="button"
                     class="trabajo-card"
                     data-img="./assets/img/art1.webp"
-                    data-title="Tarjetas Personalizadas"
-                    data-category="Papelería"
-                    aria-label="Ver imagen ampliada: Tarjetas Personalizadas – Papelería">
+                    data-title="Agendas Personalizadas"
+                    data-category="Agendas"
+                    aria-label="Ver imagen ampliada: Agendas Personalizadas – Agendas">
 
                     <div class="trabajo-card-img">
 
                         <img
                             src="./assets/img/art1.webp"
                             width="400"
-                            height="300"
+ height="533"
                             loading="lazy"
-                            alt="Tarjetas personalizadas diseñadas por Kernel Estudio Creativo">
+                            alt="Afiche de agendas personalizadas, edición especial de Kernel Estudio Creativo">
 
                         <div class="trabajo-overlay" aria-hidden="true">
 
                             <span class="trabajo-category">
-                                <i class="bi bi-tag-fill"></i> Papelería
+                                <i class="bi bi-tag-fill"></i> Agendas
                             </span>
 
                             <span class="trabajo-title">
-                                Tarjetas Personalizadas
+                                Agendas Personalizadas
                             </span>
 
                             <span class="trabajo-view">
@@ -791,27 +1047,27 @@
                     type="button"
                     class="trabajo-card"
                     data-img="./assets/img/art2.webp"
-                    data-title="Stickers Personalizados"
-                    data-category="Sublimación"
-                    aria-label="Ver imagen ampliada: Stickers Personalizados – Sublimación">
+                    data-title="Letras Corpóreas"
+                    data-category="Letras corpóreas"
+                    aria-label="Ver imagen ampliada: Letras Corpóreas – Letras corpóreas">
 
                     <div class="trabajo-card-img">
 
                         <img
                             src="./assets/img/art2.webp"
                             width="400"
-                            height="300"
+ height="533"
                             loading="lazy"
-                            alt="Stickers personalizados realizados por Kernel Estudio Creativo">
+                            alt="Letras corpóreas personalizadas para eventos, negocios y decoración">
 
                         <div class="trabajo-overlay" aria-hidden="true">
 
                             <span class="trabajo-category">
-                                <i class="bi bi-tag-fill"></i> Sublimación
+                                <i class="bi bi-tag-fill"></i> Letras corpóreas
                             </span>
 
                             <span class="trabajo-title">
-                                Stickers Personalizados
+                                Letras Corpóreas
                             </span>
 
                             <span class="trabajo-view">
@@ -833,27 +1089,27 @@
                     type="button"
                     class="trabajo-card"
                     data-img="./assets/img/art3.webp"
-                    data-title="Llaveros Personalizados"
-                    data-category="Regalería"
-                    aria-label="Ver imagen ampliada: Llaveros Personalizados – Regalería">
+                    data-title="Toppers para Tortas"
+                    data-category="Fiestas"
+                    aria-label="Ver imagen ampliada: Toppers para Tortas – Fiestas">
 
                     <div class="trabajo-card-img">
 
                         <img
                             src="./assets/img/art3.webp"
                             width="400"
-                            height="300"
+ height="533"
                             loading="lazy"
-                            alt="Llaveros personalizados realizados por Kernel Estudio Creativo">
+                            alt="Toppers personalizados para tortas de cumpleaños">
 
                         <div class="trabajo-overlay" aria-hidden="true">
 
                             <span class="trabajo-category">
-                                <i class="bi bi-tag-fill"></i> Regalería
+                                <i class="bi bi-tag-fill"></i> Fiestas
                             </span>
 
                             <span class="trabajo-title">
-                                Llaveros Personalizados
+                                Toppers para Tortas
                             </span>
 
                             <span class="trabajo-view">
@@ -875,27 +1131,27 @@
                     type="button"
                     class="trabajo-card"
                     data-img="./assets/img/art4.webp"
-                    data-title="Tazas Personalizadas"
-                    data-category="Sublimación"
-                    aria-label="Ver imagen ampliada: Tazas Personalizadas – Sublimación">
+                    data-title="Piñatas 3D y Figuras"
+                    data-category="Piñatas"
+                    aria-label="Ver imagen ampliada: Piñatas 3D y Figuras – Piñatas">
 
                     <div class="trabajo-card-img">
 
                         <img
                             src="./assets/img/art4.webp"
                             width="400"
-                            height="300"
+ height="533"
                             loading="lazy"
-                            alt="Tazas personalizadas realizadas por Kernel Estudio Creativo">
+                            alt="Piñatas 3D y figuras personalizadas hechas a mano">
 
                         <div class="trabajo-overlay" aria-hidden="true">
 
                             <span class="trabajo-category">
-                                <i class="bi bi-tag-fill"></i> Sublimación
+                                <i class="bi bi-tag-fill"></i> Piñatas
                             </span>
 
                             <span class="trabajo-title">
-                                Tazas Personalizadas
+                                Piñatas 3D y Figuras
                             </span>
 
                             <span class="trabajo-view">
@@ -917,27 +1173,27 @@
                     type="button"
                     class="trabajo-card"
                     data-img="./assets/img/art5.webp"
-                    data-title="Productos para Empresas"
-                    data-category="Corporativo"
-                    aria-label="Ver imagen ampliada: Productos para Empresas – Corporativo">
+                    data-title="Letras 3D para Eventos"
+                    data-category="Eventos"
+                    aria-label="Ver imagen ampliada: Letras 3D para Eventos – Eventos">
 
                     <div class="trabajo-card-img">
 
                         <img
                             src="./assets/img/art5.webp"
                             width="400"
-                            height="300"
+ height="533"
                             loading="lazy"
-                            alt="Productos personalizados para empresas realizados por Kernel Estudio Creativo">
+                            alt="Letras 3D para cumpleaños, baby showers y bautismos">
 
                         <div class="trabajo-overlay" aria-hidden="true">
 
                             <span class="trabajo-category">
-                                <i class="bi bi-tag-fill"></i> Corporativo
+                                <i class="bi bi-tag-fill"></i> Eventos
                             </span>
 
                             <span class="trabajo-title">
-                                Productos para Empresas
+                                Letras 3D para Eventos
                             </span>
 
                             <span class="trabajo-view">
@@ -959,27 +1215,27 @@
                     type="button"
                     class="trabajo-card"
                     data-img="./assets/img/art6.webp"
-                    data-title="Diseños Personalizados"
-                    data-category="Diseño"
-                    aria-label="Ver imagen ampliada: Diseños Personalizados – Diseño">
+                    data-title="Juegos y Punteras"
+                    data-category="Juegos"
+                    aria-label="Ver imagen ampliada: Juegos y Punteras – Juegos">
 
                     <div class="trabajo-card-img">
 
                         <img
                             src="./assets/img/art6.webp"
                             width="400"
-                            height="300"
+ height="533"
                             loading="lazy"
-                            alt="Diseños personalizados realizados por Kernel Estudio Creativo">
+                            alt="Juegos y punteras personalizados">
 
                         <div class="trabajo-overlay" aria-hidden="true">
 
                             <span class="trabajo-category">
-                                <i class="bi bi-tag-fill"></i> Diseño
+                                <i class="bi bi-tag-fill"></i> Juegos
                             </span>
 
                             <span class="trabajo-title">
-                                Diseños Personalizados
+                                Juegos y Punteras
                             </span>
 
                             <span class="trabajo-view">
@@ -1026,90 +1282,12 @@
 
         </div>
 
-        <!-- Botón -->
-        <div class="text-center mt-5">
-
-            <a
-                href="./assets/pdf/catalogo-productos.pdf"
-                target="_blank"
-                rel="noopener noreferrer"
-                class="btn btn-primary btn-lg"
-                aria-label="Abrir catálogo completo en PDF">
-
-                <i class="bi bi-file-earmark-pdf me-2"></i>
-
-                Ver Catálogo Completo
-
-            </a>
-
-        </div>
+        
 
     </div>
 
 </section>
                         <!-- ========================================================= -->
-                                             <!-- CTA -->
-                        <!-- ========================================================= -->
-<section id="cta" class="py-5">
-
-    <div class="container">
-
-        <div class="cta-box text-center">
-
-            <!-- Texto superior -->
-            <span class="text-uppercase text-primary fw-semibold">
-                ¿Listo para empezar?
-            </span>
-
-            <!-- Título -->
-            <h2 class="display-5 fw-bold mt-3">
-                Hagamos realidad tu próximo proyecto
-            </h2>
-
-            <!-- Descripción -->
-            <p class="text-muted col-lg-8 mx-auto mt-3">
-                En <strong>Kernel Estudio Creativo</strong> diseñamos y fabricamos
-                productos personalizados para emprendedores, empresas y eventos.
-                Contanos tu idea y la convertiremos en un producto único, pensado
-                especialmente para vos.
-            </p>
-
-            <!-- Botones -->
-            <div class="d-flex justify-content-center gap-3 mt-4 flex-wrap">
-
-                <!-- Botón Contacto -->
-                <a
-                    href="#contacto"
-                    class="btn btn-primary btn-lg px-4">
-
-                    <i class="bi bi-envelope-paper me-2"></i>
-
-                    Solicitar Presupuesto
-
-                </a>
-
-                <!-- Botón WhatsApp -->
-                <a
-                    href="https://wa.me/5492945907370"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    aria-label="Enviar un mensaje por WhatsApp a Kernel Estudio Creativo"
-                    class="btn btn-outline-success btn-lg px-4">
-
-                    <i class="bi bi-whatsapp me-2"></i>
-
-                    WhatsApp
-
-                </a>
-
-            </div>
-
-        </div>
-
-    </div>
-
-</section>
-                                <!-- ========================================================= -->
                                                         <!-- CONTACTO -->
                                 <!-- ========================================================= -->
 <section id="contacto" class="py-5">
@@ -1128,13 +1306,11 @@
             </h2>
 
             <p class="text-muted col-lg-7 mx-auto">
-                Si tenés una consulta, necesitás un presupuesto o querés
-                más información sobre nuestros productos, escribinos.
-                Estaremos encantados de ayudarte.
+                Escribinos por WhatsApp o por correo para consultas
+                y presupuestos.
             </p>
 
         </div>
-
         <!-- Tarjetas de contacto -->
         <div class="row justify-content-center g-4">
 
@@ -1152,52 +1328,53 @@
                     <p class="text-muted">
                         Respondemos tus consultas lo antes posible.
                     </p>
+<p class="contact-number">+54 9 2945 907370</p>
+
 
                     <a
-                        href="https://wa.me/5492945907370"
+                        href="https://wa.me/5492945907370?text=Hola%2C%20quiero%20hacer%20una%20consulta"
                         target="_blank"
                         rel="noopener noreferrer"
                         aria-label="Enviar un mensaje por WhatsApp a Kernel Estudio Creativo"
                         class="btn btn-success">
-
-                        <i class="bi bi-whatsapp me-2"></i>
-
-                      
-
-                    </a>
+<i class="bi bi-whatsapp me-2"></i>
+Escribinos por WhatsApp
+</a>
 
                 </div>
 
             </article>
 
-            <!-- Email -->
+            <!-- Correo -->
             <article class="col-md-5">
 
                 <div class="contact-card text-center">
 
-                    <i class="bi bi-envelope-fill display-4 text-primary"></i>
+                    <i class="bi bi-envelope-fill display-4 text-primary" aria-hidden="true"></i>
 
                     <h3 class="h4 mt-3">
-                        Correo Electrónico
+                        Correo
                     </h3>
 
                     <p class="text-muted">
-                        Escribinos y responderemos tu consulta a la brevedad.
+                        También podés escribirnos por correo.
                     </p>
 
+                    <p class="contact-number">kernelestudiocreativo@gmail.com</p>
+
                     <a
-                        href="mailto:info@kernelestudio.com"
-                        class="btn btn-primary"
-                        aria-label="Enviar un correo electrónico a Kernel Estudio Creativo">
-
-                        <i class="bi bi-envelope me-2"></i>
-
-
+                        href="mailto:kernelestudiocreativo@gmail.com?subject=Consulta%20desde%20la%20web"
+                        aria-label="Enviar un correo a Kernel Estudio Creativo"
+                        class="btn btn-primary">
+                        <i class="bi bi-envelope me-2" aria-hidden="true"></i>
+                        Enviar correo
                     </a>
 
                 </div>
 
             </article>
+
+
 
         </div>
 
@@ -1217,32 +1394,16 @@
 
             <!-- Logo -->
             <img
-                src="./assets/img/logo.webp"
+                src="./assets/img/logo-sm.webp"
                 class="footer-logo mb-3"
                 alt="Logo de Kernel Estudio Creativo"
                 width="90"
                 height="90"
                 loading="lazy">
 
-            <!-- Email -->
-            <div class="footer-contact mt-4">
-
-                <p>
-
-                    <i class="bi bi-envelope-fill me-2"></i>
-
-                    <a href="mailto:contacto@kernel.com">
-
-                        contacto@kernel.com
-
-                    </a>
-
-                </p>
-
-            </div>
 
             <!-- Redes Sociales -->
-            <div class="footer-social mt-5">
+            <div class="footer-social mt-4">
 
                 <h2 class="h5 mb-3">
 
@@ -1251,17 +1412,15 @@
                 </h2>
 
                 <a
-                    href="https://instagram.com/TU_USUARIO"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    aria-label="Visitar Instagram de Kernel Estudio Creativo">
-
-                    <i class="bi bi-instagram"></i>
-
-                </a>
+href="https://www.instagram.com/kernel.studiocreativo/"
+target="_blank"
+rel="noopener noreferrer"
+aria-label="Visitar Instagram de Kernel Estudio Creativo">
+<i class="bi bi-instagram"></i>
+</a>
 
                 <a
-                    href="https://tiktok.com/@TU_USUARIO"
+                    href="https://www.tiktok.com/@kernel.studiocreativo"
                     target="_blank"
                     rel="noopener noreferrer"
                     aria-label="Visitar TikTok de Kernel Estudio Creativo">
@@ -1287,7 +1446,24 @@
 
 </footer>
 <!-- Bootstrap JS -->
-<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+
+<!-- ========================================================= -->
+<!-- BOTÓN FLOTANTE DE WHATSAPP -->
+<!-- Se oculta solo cuando la sección Contacto está a la vista. -->
+<!-- ========================================================= -->
+<a
+    id="waFloat"
+    class="wa-float"
+    href="https://wa.me/5492945907370?text=Hola%2C%20quiero%20hacer%20una%20consulta"
+    target="_blank"
+    rel="noopener noreferrer"
+    aria-label="Escribinos por WhatsApp">
+    <i class="bi bi-whatsapp" aria-hidden="true"></i>
+    <span class="wa-float-label">WhatsApp</span>
+</a>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
 
 <!-- Tu JavaScript -->
 <script src="assets/js/main.js"></script>
