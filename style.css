@@ -1,0 +1,1878 @@
+/*==================================================
+                    VARIABLES
+==================================================*/
+
+:root{
+
+    /*==============================================
+                    COLORES
+        (paleta basada en la identidad de marca
+         Kernel: azul primario + acento púrpura)
+    ==============================================*/
+
+    --primary:#0b57d0;
+    --primary-dark:#083f9e;
+
+    --accent:#6c4fe0;
+    --accent-dark:#5539c4;
+
+    --secondary:#667085;
+
+    --dark:#14213d;
+
+    --gray:#667085;
+
+    --light:#f8f9fa;
+
+    --white:#ffffff;
+
+    --border:#e7e9f5;
+--footer-bg:#101b3d;
+
+    /*==============================================
+            OVERRIDE VARIABLES DE BOOTSTRAP
+        (para que text-primary, bg-primary-subtle,
+         btn-outline-primary, links, etc. usen la
+         paleta de marca sin tocar el HTML)
+    ==============================================*/
+
+    --bs-primary:#0b57d0;
+    --bs-primary-rgb:11,87,208;
+    --bs-primary-text-emphasis:#083f9e;
+    --bs-primary-bg-subtle:#e6edfb;
+    --bs-primary-border-subtle:#b9cdf5;
+    --bs-link-color:#0b57d0;
+    --bs-link-color-rgb:11,87,208;
+    --bs-link-hover-color:#083f9e;
+    --bs-link-hover-color-rgb:8,63,158;
+
+
+    /*==============================================
+                    FONDOS
+    ==============================================*/
+
+    --bg-light:#f7f6fe;
+
+    --bg-gradient:linear-gradient(135deg,#ffffff 0%,#f3f0ff 55%,#e6ddfb 100%);
+
+    --bg-cta:linear-gradient(135deg,#0b57d0,#6c4fe0);
+
+
+    /*==============================================
+                    SOMBRAS
+    ==============================================*/
+
+    --shadow:0 10px 30px rgba(11,87,208,.08);
+
+    --shadow-hover:0 20px 40px rgba(11,87,208,.18);
+
+
+    /*==============================================
+                    BORDES
+    ==============================================*/
+
+    --radius:18px;
+
+    --radius-lg:20px;
+
+    --radius-pill:50px;
+
+
+    /*==============================================
+                    TRANSICIONES
+    ==============================================*/
+
+    --transition:.35s ease;
+
+}
+/*==================================================
+                    RESET
+==================================================*/
+
+*,
+*::before,
+*::after{
+
+    margin:0;
+
+    padding:0;
+
+    box-sizing:border-box;
+
+}
+
+html{
+
+    scroll-behavior:smooth;
+
+}
+
+body{
+
+    font-family:'Poppins',sans-serif;
+
+    color:var(--dark);
+
+    background:var(--white);
+
+    line-height:1.7;
+
+    overflow-x:hidden;
+
+}
+
+img{
+
+    display:block;
+
+    max-width:100%;
+
+    height:auto;
+
+}
+
+a{
+
+    text-decoration:none;
+
+    transition:var(--transition);
+
+}
+
+ul{
+
+    list-style:none;
+
+}
+
+
+
+
+/*==================================================
+                BOTONES
+==================================================*/
+
+.btn{
+
+    border-radius:50px;
+
+    padding:12px 28px;
+
+    font-weight:600;
+
+    transition:.35s;
+
+}
+
+.btn-primary{
+
+    background:var(--primary);
+
+    border:none;
+
+}
+
+.btn-primary:hover{
+
+    background:var(--primary-dark);
+
+    transform:translateY(-3px);
+
+}
+
+.btn-outline-primary:hover{
+
+    transform:translateY(-3px);
+
+}
+
+.btn-success:hover{
+
+    transform:translateY(-3px);
+
+}
+/*==================================================
+                ESTILOS GENERALES
+==================================================*/
+/*==================================================
+                SCROLL SUAVE
+==================================================*/
+
+
+section{
+
+    padding:100px 0;
+
+}
+
+section h2{
+
+    color:var(--dark);
+
+    font-weight:700;
+
+}
+
+section p{
+
+    color:var(--gray);
+
+}
+
+section img{
+
+    border-radius:var(--radius);
+
+}
+
+
+/*==================================================
+                    NAVBAR
+==================================================*/
+
+.navbar{
+
+    padding:18px 0;
+
+    background:var(--white) !important;
+
+    transition:var(--transition);
+
+    box-shadow:var(--shadow);
+
+}
+
+.navbar-brand img{
+
+    width:60px;
+
+}
+
+
+.navbar-brand small{
+
+    font-size:.85rem;
+
+    color:var(--secondary);
+
+}
+
+.nav-link{
+
+    position:relative;
+
+    margin-left:18px;
+
+    color:var(--dark);
+
+    font-weight:500;
+
+    transition:var(--transition);
+
+}
+
+.nav-link:hover,
+
+.nav-link:focus{
+
+    color:var(--primary);
+
+}
+
+.nav-link::after{
+
+    content:"";
+
+    position:absolute;
+
+    left:0;
+
+    bottom:-5px;
+
+    width:0;
+
+    height:2px;
+
+    background:var(--primary);
+
+    transition:var(--transition);
+
+}
+
+.nav-link:hover::after,
+
+.nav-link:focus::after{
+
+    width:100%;
+
+}
+
+.navbar-toggler{
+
+    border:none;
+
+}
+
+.navbar-toggler:focus{
+
+    box-shadow:none;
+
+}
+/* Navbar al hacer scroll */
+
+.navbar.scrolled{
+
+    padding:12px 0;
+
+    box-shadow:0 10px 30px rgba(0,0,0,.08);
+
+    backdrop-filter:blur(12px);
+
+}
+
+/*==================================================
+                    HERO
+==================================================*/
+
+#inicio{
+
+    padding-top:140px;
+
+    padding-bottom:80px;
+
+    background:var(--bg-gradient);
+
+    overflow:hidden;
+
+}
+
+#inicio h1{
+
+    color:var(--dark);
+
+    font-weight:800;
+
+    line-height:1.2;
+
+}
+
+#inicio p{
+
+    color:var(--gray);
+
+    font-size:1.1rem;
+
+    max-width:600px;
+
+}
+
+.hero-img{
+
+    max-width:480px;
+
+    width:100%;
+
+    height:auto;
+
+    margin:auto;
+
+    animation:float 4s ease-in-out infinite;
+
+}
+
+.badge{
+
+    border-radius:var(--radius-pill);
+
+}
+
+/*==================================================
+        TEXTO EN DEGRADÉ (identidad de marca)
+==================================================*/
+
+.text-gradient{
+
+    background:linear-gradient(135deg,var(--primary),var(--accent));
+
+    -webkit-background-clip:text;
+
+    background-clip:text;
+
+    color:transparent;
+
+}
+
+/*==================================================
+                BENEFICIOS HERO
+==================================================*/
+
+#inicio .col-4{
+
+    padding:20px;
+
+}
+
+#inicio .col-4 i{
+
+    display:inline-block;
+
+    margin-bottom:12px;
+
+    color:var(--primary);
+
+}
+
+
+#inicio small{
+
+    color:var(--gray);
+
+}
+
+/*==================================================
+                BADGE HERO
+==================================================*/
+
+.badge{
+
+    font-size:.9rem;
+
+    letter-spacing:1px;
+
+    border-radius:var(--radius-pill);
+
+}
+/*==================================================
+                NUESTROS SERVICIOS
+==================================================*/
+
+#servicios{
+
+    padding:100px 0;
+
+    background:var(--white);
+
+}
+
+#servicios h2{
+
+    color:var(--dark);
+
+    font-weight:700;
+
+}
+
+#servicios p{
+
+    color:var(--gray);
+
+}
+
+#servicios .row{
+
+    row-gap:1.5rem;
+
+}
+/*==================================================
+                TARJETAS SERVICIOS
+==================================================*/
+
+.service-card{
+
+    position: relative;
+
+    overflow: hidden;
+
+    background: linear-gradient(180deg,#ffffff,#fcfcff);
+
+    border:1px solid rgba(13,110,253,.08);
+
+    border-radius:24px;
+
+    padding:45px 35px;
+
+    text-align:center;
+
+    height:100%;
+
+    box-shadow:0 12px 35px rgba(0,0,0,.05);
+
+    transition:all .35s ease;
+
+}
+
+/* Línea superior animada */
+
+.service-card::before{
+
+    content:"";
+
+    position:absolute;
+
+    top:0;
+
+    left:0;
+
+    width:100%;
+
+    height:5px;
+
+    background:linear-gradient(
+        90deg,
+        var(--primary),
+        var(--accent)
+    );
+
+    transform:scaleX(0);
+
+    transform-origin:left;
+
+    transition:.4s;
+
+}
+
+.service-card:hover::before{
+
+    transform:scaleX(1);
+
+}
+
+/* Hover */
+
+.service-card:hover{
+
+    transform:translateY(-12px);
+
+    border-color:rgba(13,110,253,.25);
+
+    box-shadow:
+        0 25px 50px rgba(13,110,253,.15),
+        0 10px 25px rgba(0,0,0,.08);
+
+}
+
+/*------------------------------
+            Icono
+------------------------------*/
+
+.service-icon{
+
+    width:90px;
+
+    height:90px;
+
+    margin:0 auto 28px;
+
+    border-radius:50%;
+
+    background:linear-gradient(135deg,#eef5ff,#ffffff);
+
+    display:flex;
+
+    align-items:center;
+
+    justify-content:center;
+
+    box-shadow:0 10px 25px rgba(13,110,253,.10);
+
+    transition:all .35s ease;
+
+}
+
+.service-icon i{
+
+    font-size:2.3rem;
+
+    color:var(--primary);
+
+    transition:.35s;
+
+}
+
+/* Variante púrpura (segundo color de marca) */
+
+.service-icon--accent{
+
+    background:linear-gradient(135deg,#f1ecff,#ffffff);
+
+    box-shadow:0 10px 25px rgba(108,79,224,.15);
+
+}
+
+.service-icon--accent i{
+
+    color:var(--accent);
+
+}
+
+.service-card:hover .service-icon{
+
+    transform:rotate(8deg) scale(1.08);
+
+}
+
+.service-card:hover .service-icon i{
+
+    transform:scale(1.15);
+
+}
+
+/*------------------------------
+            Texto
+------------------------------*/
+
+.service-card h3{
+
+    margin-bottom:18px;
+
+    font-size:1.65rem;
+
+    font-weight:700;
+
+    color:var(--dark);
+
+}
+
+.service-card p{
+
+    color:var(--gray);
+
+    line-height:1.8;
+
+    margin-bottom:0;
+
+}
+
+/*------------------------------
+            Link
+------------------------------*/
+
+.service-link{
+
+    display:inline-flex;
+
+    align-items:center;
+
+    gap:8px;
+
+    margin-top:18px;
+
+    color:var(--primary);
+
+    font-weight:600;
+
+    text-decoration:none;
+
+    transition:all .3s ease;
+
+}
+
+.service-link:hover{
+
+    color:var(--primary-dark);
+
+    gap:14px;
+
+}
+
+.service-link i{
+
+    transition:.3s;
+
+}
+
+/*------------------------------
+        Tarjeta destacada
+------------------------------*/
+
+
+
+/*==================================================
+                SOBRE NOSOTROS
+==================================================*/
+
+#nosotros{
+
+    padding:100px 0;
+
+    background:#f8f9fc;
+
+}
+
+#nosotros img{
+
+    border-radius:20px;
+
+    box-shadow:var(--shadow);
+
+    transition:.4s;
+
+}
+
+#nosotros img:hover{
+
+    transform:scale(1.03);
+
+}
+
+#nosotros h2{
+
+    font-weight:700;
+
+    color:var(--dark);
+
+}
+
+#nosotros p{
+
+    color:var(--gray);
+
+}
+
+/*------------------------------
+        BENEFICIOS
+-------------------------------*/
+
+.feature-box{
+
+    background:#ffffff;
+
+    padding:18px;
+
+    border-radius:15px;
+
+    box-shadow:0 5px 20px rgba(0,0,0,.05);
+
+    transition:.3s;
+
+    font-weight:500;
+
+}
+
+.feature-box:hover{
+
+    transform:translateY(-5px);
+
+}
+
+.feature-box i{
+
+    color:var(--primary);
+
+    font-size:1.2rem;
+
+    margin-right:8px;
+
+}
+
+
+/*==================================================
+            ¿POR QUÉ ELEGIRNOS?
+==================================================*/
+
+#elegirnos{
+
+    padding:100px 0;
+
+    background:#ffffff;
+
+}
+
+#elegirnos h2{
+
+    font-weight:700;
+
+}
+
+#elegirnos p{
+
+    color:var(--gray);
+
+}
+
+/*------------------------------
+        TARJETAS
+-------------------------------*/
+.advantage-card{
+
+    background:var(--white);
+
+    border-radius:var(--radius-lg);
+
+    padding:40px 25px;
+
+    text-align:center;
+
+    height:100%;
+
+    box-shadow:var(--shadow);
+
+    transition:var(--transition);
+
+}
+
+.advantage-card:hover{
+
+    transform:translateY(-10px);
+
+    box-shadow:var(--shadow-hover);
+
+}
+/*==================================================
+                NUESTROS TRABAJOS
+==================================================*/
+
+#trabajos{
+
+    background:var(--bg-light);
+
+}
+
+#trabajos img{
+
+    display:block;
+
+}
+
+/*------------------------------
+        CARD (botón)
+------------------------------*/
+
+.trabajo-card{
+
+    display:block;
+
+    width:100%;
+
+    padding:0;
+
+    border:none;
+
+    background:none;
+
+    font:inherit;
+
+    text-align:left;
+
+    color:inherit;
+
+    cursor:pointer;
+
+    border-radius:var(--radius-lg);
+
+    box-shadow:var(--shadow);
+
+    transition:var(--transition);
+
+}
+
+.trabajo-card:hover,
+.trabajo-card:focus-visible{
+
+    transform:translateY(-8px);
+
+    box-shadow:var(--shadow-hover);
+
+}
+
+.trabajo-card:focus-visible{
+
+    outline:3px solid var(--primary);
+
+    outline-offset:3px;
+
+}
+
+/*------------------------------
+        IMAGEN + OVERLAY
+------------------------------*/
+
+.trabajo-card-img{
+
+    position:relative;
+
+    overflow:hidden;
+
+    border-radius:var(--radius-lg);
+
+}
+
+.trabajo-card-img img{
+
+    width:100%;
+
+    aspect-ratio:3/4;
+    height:auto;
+    object-fit:cover;
+    object-position:top center;
+
+    transition:transform .6s ease;
+
+}
+
+.trabajo-card:hover .trabajo-card-img img,
+.trabajo-card:focus-visible .trabajo-card-img img{
+
+    transform:scale(1.08);
+
+}
+
+.trabajo-overlay{
+
+    position:absolute;
+
+    inset:0;
+
+    display:flex;
+
+    flex-direction:column;
+
+    justify-content:flex-end;
+
+    padding:20px;
+
+    background:linear-gradient(
+        180deg,
+        rgba(16,27,61,0) 40%,
+        rgba(16,27,61,.85) 100%
+    );
+
+}
+
+.trabajo-category{
+
+    display:inline-flex;
+
+    align-items:center;
+
+    gap:6px;
+
+    align-self:flex-start;
+
+    background:rgba(255,255,255,.18);
+
+    backdrop-filter:blur(6px);
+
+    color:#fff;
+
+    font-size:.72rem;
+
+    font-weight:600;
+
+    text-transform:uppercase;
+
+    letter-spacing:.5px;
+
+    padding:5px 12px;
+
+    border-radius:var(--radius-pill);
+
+    margin-bottom:10px;
+
+}
+
+.trabajo-title{
+
+    display:block;
+
+    color:#fff;
+
+    font-size:1.1rem;
+
+    font-weight:700;
+
+    line-height:1.3;
+
+}
+
+.trabajo-view{
+
+    display:inline-flex;
+
+    align-items:center;
+
+    gap:6px;
+
+    margin-top:8px;
+
+    color:#fff;
+
+    font-size:.85rem;
+
+    font-weight:600;
+
+    opacity:0;
+
+    transform:translateY(6px);
+
+    transition:var(--transition);
+
+}
+
+.trabajo-card:hover .trabajo-view,
+.trabajo-card:focus-visible .trabajo-view{
+
+    opacity:.95;
+
+    transform:translateY(0);
+
+}
+
+/*------------------------------
+    MODAL - VISTA AMPLIADA
+------------------------------*/
+
+.trabajo-modal-content{
+
+    border:none;
+
+    border-radius:var(--radius-lg);
+
+    overflow:hidden;
+
+    box-shadow:var(--shadow-hover);
+
+}
+
+.trabajo-modal-content .modal-header{
+
+    padding:24px 24px 0;
+
+}
+
+.trabajo-modal-content .modal-body img{
+
+    max-height:70vh;
+
+    object-fit:contain;
+
+}
+
+.trabajo-modal-category{
+
+    display:inline-block;
+
+    color:var(--accent);
+
+    font-size:.78rem;
+
+    font-weight:700;
+
+    text-transform:uppercase;
+
+    letter-spacing:.5px;
+
+}
+
+#trabajos .btn{
+
+    margin-top:20px;
+
+}
+/*==================================================
+                        CTA
+==================================================*/
+
+#cta{
+
+    background:var(--bg-cta);
+
+    color:var(--white);
+
+}
+
+
+#cta h2{
+
+    color:var(--white);
+
+}
+
+#cta p{
+
+    color:rgba(255,255,255,.85);
+
+}
+
+#cta .btn-primary{
+
+    background:var(--white);
+
+    color:var(--primary);
+
+    border:none;
+
+}
+
+#cta .btn-primary:hover{
+
+    background:#f1f1f1;
+
+}
+
+#cta .btn-outline-primary{
+
+    border:2px solid var(--white);
+
+    color:var(--white);
+
+}
+
+#cta .btn-outline-primary:hover{
+
+    background:var(--white);
+
+    color:var(--primary);
+
+}
+
+/*==================================================
+                    CONTACTO
+==================================================*/
+
+#contacto{
+
+    background:var(--white);
+
+}
+
+/*------------------------------
+        TARJETAS
+-------------------------------*/
+
+.contact-card{
+
+    background:var(--white);
+
+    border-radius:var(--radius-lg);
+
+    padding:40px 30px;
+
+    text-align:center;
+
+    height:100%;
+
+    box-shadow:var(--shadow);
+
+    transition:var(--transition);
+
+}
+
+.contact-card:hover{
+
+    transform:translateY(-8px);
+
+    box-shadow:var(--shadow-hover);
+
+}
+
+.contact-card i{
+
+    font-size:3rem;
+
+    margin-bottom:20px;
+
+}
+
+.contact-card h3{
+
+    font-weight:700;
+
+    margin-bottom:15px;
+
+}
+
+.contact-card .btn{
+
+    margin-top:15px;
+
+    border-radius:var(--radius-pill);
+
+}
+/*==================================================
+                    FOOTER
+==================================================*/
+
+#footer{
+
+    background:var(--footer-bg);
+
+    color:var(--white);
+
+    padding:70px 0 30px;
+
+}
+
+.footer-logo{
+
+    width:90px;
+
+    margin:auto;
+
+}
+
+
+.footer-contact p{
+
+    margin-bottom:12px;
+
+    font-size:1rem;
+
+}
+
+.footer-contact i{
+
+    color:var(--primary);
+
+    margin-right:8px;
+
+}
+
+.footer-contact a{
+
+    color:var(--white);
+
+    transition:var(--transition);
+
+}
+
+.footer-contact a:hover{
+
+    color:var(--primary);
+
+}
+
+.footer-social h2{
+
+    color:var(--white);
+
+    font-weight:600;
+
+}
+
+.footer-social a{
+
+    width:55px;
+
+    height:55px;
+
+    display:inline-flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    margin:0 8px;
+
+    border-radius:50%;
+
+    background:rgba(255,255,255,.08);
+
+    color:var(--white);
+
+    font-size:1.4rem;
+
+    transition:var(--transition);
+
+}
+
+.footer-social a:hover{
+
+    background:var(--primary);
+
+    transform:translateY(-6px);
+
+}
+
+#footer hr{
+
+    border-color:rgba(255,255,255,.15);
+
+}
+
+#footer .small{
+
+    color:#cbd5e1;
+
+}
+/*==================================================
+                    SCROLLBAR
+==================================================*/
+
+::-webkit-scrollbar{
+
+    width:10px;
+
+}
+
+::-webkit-scrollbar-track{
+
+    background:var(--light);
+
+}
+
+::-webkit-scrollbar-thumb{
+
+    background:var(--primary);
+
+    border-radius:var(--radius-pill);
+
+    transition:var(--transition);
+
+}
+
+::-webkit-scrollbar-thumb:hover{
+
+    background:var(--primary-dark);
+
+}
+/*==================================================
+                SELECCIÓN
+==================================================*/
+
+::selection{
+
+    background:var(--primary);
+
+    color:var(--white);
+
+}
+/*==================================================
+                    RESPONSIVE
+==================================================*/
+
+/*------------------------------
+        TABLETS
+-------------------------------*/
+
+@media (max-width:991px){
+
+    #inicio{
+
+        text-align:center;
+
+        padding-top:120px;
+
+    }
+
+    .hero-img{
+
+        max-width:380px;
+
+        margin-top:50px;
+
+    }
+
+    #nosotros{
+
+        text-align:center;
+
+    }
+
+    #nosotros img{
+
+        margin-bottom:40px;
+
+    }
+
+    .feature-box{
+
+        margin-bottom:15px;
+
+    }
+
+}
+
+/*------------------------------
+        TABLETS PEQUEÑAS
+-------------------------------*/
+
+@media (max-width:768px){
+
+    section{
+
+        padding:70px 0;
+
+    }
+
+    h1{
+
+        font-size:2.3rem;
+
+    }
+
+    h2,
+    .display-5{
+
+        font-size:2rem;
+
+    }
+
+    .service-card,
+    .advantage-card,
+    .contact-card{
+
+        margin-bottom:25px;
+
+    }
+
+    .trabajo-card-img img{
+        height:auto;
+    }
+
+    .footer-social a{
+
+        width:50px;
+
+        height:50px;
+
+    }
+
+}
+
+/*------------------------------
+        MÓVILES
+-------------------------------*/
+
+@media (max-width:576px){
+
+
+    .navbar-brand img{
+
+        width:50px;
+
+    }
+
+    .hero-img{
+
+        max-width:300px;
+
+    }
+
+    .btn{
+
+        width:100%;
+
+        margin-bottom:10px;
+
+    }
+
+
+}
+/*==================================================
+AJUSTES (auditoría - etapa 1)
+==================================================*/
+
+/* Compensa la navbar fija al navegar por anclas */
+html{
+    scroll-padding-top:110px;
+}
+
+/* Hero: altura acorde a la navbar fija */
+#inicio .container > .row{
+    min-height:calc(100vh - 220px);
+}
+
+/* CTA: legibilidad sobre el degradado */
+#cta .text-primary{
+    color:var(--white) !important;
+}
+
+#cta .text-muted{
+    color:rgba(255,255,255,.92) !important;
+}
+
+#cta .btn-success{
+    border:2px solid var(--white);
+}
+
+
+/*==================================================
+AJUSTES (auditoría - etapa 2)
+==================================================*/
+
+/* Espaciado vertical de secciones (py-5 de Bootstrap usa !important) */
+section.py-5{
+    padding-top:80px !important;
+    padding-bottom:80px !important;
+}
+
+@media (max-width:768px){
+    section.py-5{
+        padding-top:60px !important;
+        padding-bottom:60px !important;
+    }
+}
+
+/* Hero: el logo flota suavemente */
+@keyframes float{
+    0%,100%{ transform:translateY(0); }
+    50%{ transform:translateY(-12px); }
+}
+
+/* Tarjeta de contacto: botón con texto, número visible */
+.contact-card .btn i{
+    font-size:1.1rem;
+    margin-bottom:0;
+}
+
+.contact-number{
+    font-weight:600;
+    color:var(--dark) !important;
+    margin-bottom:0;
+}
+
+/* Respeta a quienes piden menos movimiento */
+@media (prefers-reduced-motion: reduce){
+    html{ scroll-behavior:auto; }
+    *,
+    *::before,
+    *::after{
+        animation:none !important;
+        transition:none !important;
+    }
+}
+
+
+/*==================================================
+AJUSTES (auditoría - etapa 3)
+==================================================*/
+
+/* Accesibilidad: enlace "Saltar al contenido" */
+.skip-link{
+    position:fixed;
+    top:12px;
+    left:12px;
+    z-index:2000;
+    padding:10px 18px;
+    border-radius:var(--radius-pill);
+    background:var(--primary);
+    color:var(--white);
+    font-weight:600;
+    transform:translateY(-200%);
+    transition:transform .2s ease;
+}
+
+.skip-link:focus{
+    transform:translateY(0);
+    color:var(--white);
+}
+
+main:focus{
+    outline:none;
+}
+
+/* Accesibilidad: foco visible para teclado */
+a:focus-visible,
+.btn:focus-visible,
+.nav-link:focus-visible,
+.navbar-toggler:focus-visible,
+.btn-close:focus-visible{
+    outline:3px solid var(--primary);
+    outline-offset:3px;
+    border-radius:6px;
+}
+
+#cta a:focus-visible,
+#footer a:focus-visible{
+    outline-color:var(--white);
+}
+
+/* Beneficios del hero (antes eran títulos h2) */
+.hero-benefit-title{
+    display:block;
+    margin:.5rem 0 .25rem;
+    font-size:1rem;
+    font-weight:600;
+    color:var(--dark);
+}
+
+/* Página 404 */
+.error-page{
+    min-height:100vh;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    padding:80px 20px;
+    background:var(--bg-gradient);
+}
+
+.error-box{
+    background:var(--white);
+    padding:60px 40px;
+    border-radius:25px;
+    box-shadow:var(--shadow);
+}
+
+.error-logo{
+    width:120px;
+    margin:auto;
+}
+
+.error-code{
+    font-size:4rem;
+    font-weight:800;
+    line-height:1;
+}
+
+/* Footer: texto legible sobre fondo oscuro (text-muted de Bootstrap usa !important) */
+#footer .small,
+#footer .text-muted{
+    color:rgba(255,255,255,.72) !important;
+}
+
+/*==================================================
+AGENDAS Y CUADERNOS (videos)
+==================================================*/
+
+#agendas{
+    background:var(--bg-gradient);
+}
+
+.video-card{
+    height:100%;
+    background:var(--white);
+    border-radius:var(--radius-lg);
+    box-shadow:var(--shadow);
+    overflow:hidden;
+    display:flex;
+    flex-direction:column;
+    transition:transform .3s ease, box-shadow .3s ease;
+}
+
+.video-card:hover{
+    transform:translateY(-6px);
+    box-shadow:var(--shadow-hover);
+}
+
+.video-card-media{
+    position:relative;
+    aspect-ratio:3/4;
+    background:var(--dark);
+}
+
+.video-card-video{
+    display:block;
+    width:100%;
+    height:100%;
+    object-fit:cover;
+}
+
+.video-play{
+    position:absolute;
+    inset:0;
+    width:100%;
+    height:100%;
+    margin:0;
+    padding:0;
+    border:0;
+    background:transparent;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    cursor:pointer;
+}
+
+.video-play i{
+    width:68px;
+    height:68px;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    padding-left:4px;
+    border-radius:50%;
+    background:rgba(255,255,255,.92);
+    color:var(--primary);
+    font-size:2rem;
+    margin:0;
+    box-shadow:0 6px 20px rgba(0,0,0,.25);
+    transition:transform .25s ease, opacity .25s ease;
+}
+
+.video-play:hover i{
+    transform:scale(1.08);
+}
+
+.video-card.is-playing .video-play i{
+    opacity:0;
+}
+
+.video-card.is-playing .video-play:focus-visible i,
+.video-card.is-playing .video-play:hover i{
+    opacity:1;
+}
+
+.video-card-body{
+    padding:20px 22px 24px;
+}
+
+.video-card-tag{
+    display:inline-block;
+    margin-bottom:8px;
+    padding:4px 12px;
+    border-radius:var(--radius-pill);
+    background:var(--bg-light);
+    color:var(--primary);
+    font-size:.75rem;
+    font-weight:700;
+    letter-spacing:.4px;
+    text-transform:uppercase;
+}
+
+.video-card-body h3{
+    font-weight:700;
+    color:var(--dark);
+    margin-bottom:6px;
+}
+
+.video-card-body p{
+    margin-bottom:0;
+    color:var(--gray);
+    font-size:.95rem;
+}
+
+
+/* Datos clave de las agendas */
+.agenda-facts{
+    display:flex;
+    flex-wrap:wrap;
+    justify-content:center;
+    gap:12px;
+    margin:40px 0 0;
+    padding:0;
+}
+
+.agenda-facts li{
+    display:flex;
+    align-items:center;
+    gap:8px;
+    padding:10px 18px;
+    border-radius:var(--radius-pill);
+    background:var(--white);
+    box-shadow:var(--shadow);
+    color:var(--dark);
+    font-weight:500;
+    font-size:.95rem;
+}
+
+.agenda-facts i{
+    color:var(--primary);
+}
+
+
+/* Botón "Diseñá tu agenda" en la barra de navegación */
+.navbar .nav-cta{
+    padding:9px 20px;
+    font-size:.95rem;
+    white-space:nowrap;
+    margin:0 0 0 12px;
+}
+
+@media (max-width:991px){
+    .navbar .nav-item-cta{
+        padding:12px 0 6px;
+    }
+
+    .navbar .nav-cta{
+        margin:0;
+        width:100%;
+        text-align:center;
+    }
+}
+
+/* Barra: que los links no se partan en pantallas medianas */
+.navbar .nav-link{
+    white-space:nowrap;
+}
+
+@media (min-width:992px) and (max-width:1199px){
+    .navbar .nav-link{
+        margin-left:6px;
+        padding-left:8px;
+        padding-right:8px;
+        font-size:.92rem;
+    }
+
+    .navbar .nav-cta{
+        margin-left:6px;
+        padding:8px 14px;
+        font-size:.9rem;
+    }
+}
+
+
+/*==================================================
+BOTÓN FLOTANTE DE WHATSAPP
+==================================================*/
+
+.wa-float{
+    position:fixed;
+    right:max(16px, env(safe-area-inset-right));
+    bottom:max(16px, env(safe-area-inset-bottom));
+    z-index:1020;
+    display:inline-flex;
+    align-items:center;
+    justify-content:center;
+    gap:10px;
+    min-width:56px;
+    height:56px;
+    padding:0;
+    border-radius:var(--radius-pill);
+    background:#198754;
+    color:var(--white);
+    font-weight:600;
+    text-decoration:none;
+    box-shadow:0 8px 24px rgba(0,0,0,.28);
+    transition:transform .2s ease, background-color .2s ease, opacity .25s ease, visibility .25s ease;
+}
+
+.wa-float i{
+    margin:0;
+    font-size:1.7rem;
+    line-height:1;
+}
+
+.wa-float-label{
+    display:none;
+}
+
+.wa-float:hover,
+.wa-float:focus-visible{
+    background:#146c43;
+    color:var(--white);
+    transform:translateY(-2px);
+}
+
+.wa-float.is-hidden{
+    opacity:0;
+    visibility:hidden;
+    transform:translateY(12px);
+    pointer-events:none;
+}
+
+@media (min-width:768px){
+    .wa-float{
+        padding:0 22px 0 18px;
+    }
+
+    .wa-float-label{
+        display:inline;
+    }
+}
+
+/* Que el botón no tape el pie de página en celular */
+@media (max-width:767px){
+    #footer{
+        padding-bottom:96px !important;
+    }
+}
+
+@media print{
+    .wa-float{ display:none; }
+}
+
+
+/* Datos de contacto largos (correo) no deben desbordar la tarjeta */
+.contact-number{
+    overflow-wrap:anywhere;
+}
