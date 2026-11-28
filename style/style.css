@@ -1,11 +1,4 @@
 /*==================================================
-                GOOGLE FONTS
-==================================================*/
-
-@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap');
-
-
-/*==================================================
                     VARIABLES
 ==================================================*/
 
@@ -205,11 +198,7 @@ ul{
                 SCROLL SUAVE
 ==================================================*/
 
-html{
 
-    scroll-behavior:smooth;
-
-}
 section{
 
     padding:100px 0;
@@ -259,15 +248,6 @@ section img{
 
 }
 
-.navbar-brand h4{
-
-    color:var(--primary);
-
-    font-weight:700;
-
-    margin-bottom:0;
-
-}
 
 .navbar-brand small{
 
@@ -354,7 +334,7 @@ section img{
                     HERO
 ==================================================*/
 
-#hero{
+#inicio{
 
     padding-top:140px;
 
@@ -366,7 +346,7 @@ section img{
 
 }
 
-#hero h1{
+#inicio h1{
 
     color:var(--dark);
 
@@ -376,7 +356,7 @@ section img{
 
 }
 
-#hero p{
+#inicio p{
 
     color:var(--gray);
 
@@ -426,13 +406,13 @@ section img{
                 BENEFICIOS HERO
 ==================================================*/
 
-#hero .col-4{
+#inicio .col-4{
 
     padding:20px;
 
 }
 
-#hero i{
+#inicio .col-4 i{
 
     display:inline-block;
 
@@ -442,17 +422,8 @@ section img{
 
 }
 
-#hero h6{
 
-    margin-bottom:4px;
-
-    font-weight:600;
-
-    color:var(--dark);
-
-}
-
-#hero small{
+#inicio small{
 
     color:var(--gray);
 
@@ -714,23 +685,7 @@ section img{
         Tarjeta destacada
 ------------------------------*/
 
-.featured{
 
-    background:linear-gradient(
-        135deg,
-        #f4f9ff,
-        #ffffff
-    );
-
-    border:1px solid rgba(13,110,253,.18);
-
-}
-
-.featured:hover{
-
-    border-color:var(--primary);
-
-}
 
 /*==================================================
                 SOBRE NOSOTROS
@@ -946,9 +901,10 @@ section img{
 
     width:100%;
 
-    height:280px;
-
+    aspect-ratio:3/4;
+    height:auto;
     object-fit:cover;
+    object-position:top center;
 
     transition:transform .6s ease;
 
@@ -1088,7 +1044,7 @@ section img{
 
     max-height:70vh;
 
-    object-fit:cover;
+    object-fit:contain;
 
 }
 
@@ -1125,13 +1081,6 @@ section img{
 
 }
 
-.cta-content{
-
-    max-width:800px;
-
-    margin:auto;
-
-}
 
 #cta h2{
 
@@ -1262,17 +1211,6 @@ section img{
 
 }
 
-.footer-text{
-
-    max-width:600px;
-
-    margin:auto;
-
-    color:#d1d5db;
-
-    line-height:1.8;
-
-}
 
 .footer-contact p{
 
@@ -1409,7 +1347,7 @@ section img{
 
 @media (max-width:991px){
 
-    #hero{
+    #inicio{
 
         text-align:center;
 
@@ -1479,9 +1417,7 @@ section img{
     }
 
     .trabajo-card-img img{
-
-        height:240px;
-
+        height:auto;
     }
 
     .footer-social a{
@@ -1500,11 +1436,6 @@ section img{
 
 @media (max-width:576px){
 
-    .navbar-brand h4{
-
-        font-size:1.1rem;
-
-    }
 
     .navbar-brand img{
 
@@ -1526,127 +1457,422 @@ section img{
 
     }
 
-    .footer-text{
-
-        font-size:.95rem;
-
-    }
 
 }
 /*==================================================
-                PÁGINA CURSOS
+AJUSTES (auditoría - etapa 1)
 ==================================================*/
 
-.construction{
-
-    min-height:100vh;
-
-    display:flex;
-
-    justify-content:center;
-
-    align-items:center;
-
-    padding:80px 20px;
-
-    background:var(--bg-gradient);
-
+/* Compensa la navbar fija al navegar por anclas */
+html{
+    scroll-padding-top:110px;
 }
 
-.construction-box{
-
-    background:var(--white);
-
-    padding:60px 40px;
-
-    border-radius:25px;
-
-    box-shadow:var(--shadow);
-
+/* Hero: altura acorde a la navbar fija */
+#inicio .container > .row{
+    min-height:calc(100vh - 220px);
 }
 
-.construction-logo{
-
-    width:120px;
-
-    margin:auto;
-
+/* CTA: legibilidad sobre el degradado */
+#cta .text-primary{
+    color:var(--white) !important;
 }
 
-.construction h1{
-
-    color:var(--dark);
-
+#cta .text-muted{
+    color:rgba(255,255,255,.92) !important;
 }
 
-.construction p{
-
-    color:var(--gray);
-
+#cta .btn-success{
+    border:2px solid var(--white);
 }
-.service-icon{
 
-    width:90px;
 
-    height:90px;
+/*==================================================
+AJUSTES (auditoría - etapa 2)
+==================================================*/
 
-    margin:0 auto 28px;
-
-    border-radius:50%;
-
-    background:linear-gradient(135deg,#eef5ff,#ffffff);
-
-    display:flex;
-
-    align-items:center;
-
-    justify-content:center;
-
-    box-shadow:0 10px 25px rgba(13,110,253,.10);
-
+/* Espaciado vertical de secciones (py-5 de Bootstrap usa !important) */
+section.py-5{
+    padding-top:80px !important;
+    padding-bottom:80px !important;
 }
-.service-card:hover .service-icon i{
 
-    transform:scale(1.15);
-
+@media (max-width:768px){
+    section.py-5{
+        padding-top:60px !important;
+        padding-bottom:60px !important;
+    }
 }
-.service-card h3{
 
-    font-size:1.65rem;
-
-    font-weight:700;
-
-    margin-bottom:18px;
-
+/* Hero: el logo flota suavemente */
+@keyframes float{
+    0%,100%{ transform:translateY(0); }
+    50%{ transform:translateY(-12px); }
 }
-.service-card p{
 
-    color:var(--gray);
-
-    line-height:1.8;
-
+/* Tarjeta de contacto: botón con texto, número visible */
+.contact-card .btn i{
+    font-size:1.1rem;
+    margin-bottom:0;
 }
-.service-link{
 
-    display:inline-flex;
-
-    align-items:center;
-
-    gap:8px;
-
-    margin-top:12px;
-
-    color:var(--primary);
-
+.contact-number{
     font-weight:600;
-
-    transition:var(--transition);
-
+    color:var(--dark) !important;
+    margin-bottom:0;
 }
-.service-link:hover{
 
-    color:var(--primary-dark);
+/* Respeta a quienes piden menos movimiento */
+@media (prefers-reduced-motion: reduce){
+    html{ scroll-behavior:auto; }
+    *,
+    *::before,
+    *::after{
+        animation:none !important;
+        transition:none !important;
+    }
+}
 
-    transform:translateX(4px);
 
+/*==================================================
+AJUSTES (auditoría - etapa 3)
+==================================================*/
+
+/* Accesibilidad: enlace "Saltar al contenido" */
+.skip-link{
+    position:fixed;
+    top:12px;
+    left:12px;
+    z-index:2000;
+    padding:10px 18px;
+    border-radius:var(--radius-pill);
+    background:var(--primary);
+    color:var(--white);
+    font-weight:600;
+    transform:translateY(-200%);
+    transition:transform .2s ease;
+}
+
+.skip-link:focus{
+    transform:translateY(0);
+    color:var(--white);
+}
+
+main:focus{
+    outline:none;
+}
+
+/* Accesibilidad: foco visible para teclado */
+a:focus-visible,
+.btn:focus-visible,
+.nav-link:focus-visible,
+.navbar-toggler:focus-visible,
+.btn-close:focus-visible{
+    outline:3px solid var(--primary);
+    outline-offset:3px;
+    border-radius:6px;
+}
+
+#cta a:focus-visible,
+#footer a:focus-visible{
+    outline-color:var(--white);
+}
+
+/* Beneficios del hero (antes eran títulos h2) */
+.hero-benefit-title{
+    display:block;
+    margin:.5rem 0 .25rem;
+    font-size:1rem;
+    font-weight:600;
+    color:var(--dark);
+}
+
+/* Página 404 */
+.error-page{
+    min-height:100vh;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    padding:80px 20px;
+    background:var(--bg-gradient);
+}
+
+.error-box{
+    background:var(--white);
+    padding:60px 40px;
+    border-radius:25px;
+    box-shadow:var(--shadow);
+}
+
+.error-logo{
+    width:120px;
+    margin:auto;
+}
+
+.error-code{
+    font-size:4rem;
+    font-weight:800;
+    line-height:1;
+}
+
+/* Footer: texto legible sobre fondo oscuro (text-muted de Bootstrap usa !important) */
+#footer .small,
+#footer .text-muted{
+    color:rgba(255,255,255,.72) !important;
+}
+
+/*==================================================
+AGENDAS Y CUADERNOS (videos)
+==================================================*/
+
+#agendas{
+    background:var(--bg-gradient);
+}
+
+.video-card{
+    height:100%;
+    background:var(--white);
+    border-radius:var(--radius-lg);
+    box-shadow:var(--shadow);
+    overflow:hidden;
+    display:flex;
+    flex-direction:column;
+    transition:transform .3s ease, box-shadow .3s ease;
+}
+
+.video-card:hover{
+    transform:translateY(-6px);
+    box-shadow:var(--shadow-hover);
+}
+
+.video-card-media{
+    position:relative;
+    aspect-ratio:3/4;
+    background:var(--dark);
+}
+
+.video-card-video{
+    display:block;
+    width:100%;
+    height:100%;
+    object-fit:cover;
+}
+
+.video-play{
+    position:absolute;
+    inset:0;
+    width:100%;
+    height:100%;
+    margin:0;
+    padding:0;
+    border:0;
+    background:transparent;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    cursor:pointer;
+}
+
+.video-play i{
+    width:68px;
+    height:68px;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    padding-left:4px;
+    border-radius:50%;
+    background:rgba(255,255,255,.92);
+    color:var(--primary);
+    font-size:2rem;
+    margin:0;
+    box-shadow:0 6px 20px rgba(0,0,0,.25);
+    transition:transform .25s ease, opacity .25s ease;
+}
+
+.video-play:hover i{
+    transform:scale(1.08);
+}
+
+.video-card.is-playing .video-play i{
+    opacity:0;
+}
+
+.video-card.is-playing .video-play:focus-visible i,
+.video-card.is-playing .video-play:hover i{
+    opacity:1;
+}
+
+.video-card-body{
+    padding:20px 22px 24px;
+}
+
+.video-card-tag{
+    display:inline-block;
+    margin-bottom:8px;
+    padding:4px 12px;
+    border-radius:var(--radius-pill);
+    background:var(--bg-light);
+    color:var(--primary);
+    font-size:.75rem;
+    font-weight:700;
+    letter-spacing:.4px;
+    text-transform:uppercase;
+}
+
+.video-card-body h3{
+    font-weight:700;
+    color:var(--dark);
+    margin-bottom:6px;
+}
+
+.video-card-body p{
+    margin-bottom:0;
+    color:var(--gray);
+    font-size:.95rem;
+}
+
+
+/* Datos clave de las agendas */
+.agenda-facts{
+    display:flex;
+    flex-wrap:wrap;
+    justify-content:center;
+    gap:12px;
+    margin:40px 0 0;
+    padding:0;
+}
+
+.agenda-facts li{
+    display:flex;
+    align-items:center;
+    gap:8px;
+    padding:10px 18px;
+    border-radius:var(--radius-pill);
+    background:var(--white);
+    box-shadow:var(--shadow);
+    color:var(--dark);
+    font-weight:500;
+    font-size:.95rem;
+}
+
+.agenda-facts i{
+    color:var(--primary);
+}
+
+
+/* Botón "Diseñá tu agenda" en la barra de navegación */
+.navbar .nav-cta{
+    padding:9px 20px;
+    font-size:.95rem;
+    white-space:nowrap;
+    margin:0 0 0 12px;
+}
+
+@media (max-width:991px){
+    .navbar .nav-item-cta{
+        padding:12px 0 6px;
+    }
+
+    .navbar .nav-cta{
+        margin:0;
+        width:100%;
+        text-align:center;
+    }
+}
+
+/* Barra: que los links no se partan en pantallas medianas */
+.navbar .nav-link{
+    white-space:nowrap;
+}
+
+@media (min-width:992px) and (max-width:1199px){
+    .navbar .nav-link{
+        margin-left:6px;
+        padding-left:8px;
+        padding-right:8px;
+        font-size:.92rem;
+    }
+
+    .navbar .nav-cta{
+        margin-left:6px;
+        padding:8px 14px;
+        font-size:.9rem;
+    }
+}
+
+
+/*==================================================
+BOTÓN FLOTANTE DE WHATSAPP
+==================================================*/
+
+.wa-float{
+    position:fixed;
+    right:max(16px, env(safe-area-inset-right));
+    bottom:max(16px, env(safe-area-inset-bottom));
+    z-index:1020;
+    display:inline-flex;
+    align-items:center;
+    justify-content:center;
+    gap:10px;
+    min-width:56px;
+    height:56px;
+    padding:0;
+    border-radius:var(--radius-pill);
+    background:#198754;
+    color:var(--white);
+    font-weight:600;
+    text-decoration:none;
+    box-shadow:0 8px 24px rgba(0,0,0,.28);
+    transition:transform .2s ease, background-color .2s ease, opacity .25s ease, visibility .25s ease;
+}
+
+.wa-float i{
+    margin:0;
+    font-size:1.7rem;
+    line-height:1;
+}
+
+.wa-float-label{
+    display:none;
+}
+
+.wa-float:hover,
+.wa-float:focus-visible{
+    background:#146c43;
+    color:var(--white);
+    transform:translateY(-2px);
+}
+
+.wa-float.is-hidden{
+    opacity:0;
+    visibility:hidden;
+    transform:translateY(12px);
+    pointer-events:none;
+}
+
+@media (min-width:768px){
+    .wa-float{
+        padding:0 22px 0 18px;
+    }
+
+    .wa-float-label{
+        display:inline;
+    }
+}
+
+/* Que el botón no tape el pie de página en celular */
+@media (max-width:767px){
+    #footer{
+        padding-bottom:96px !important;
+    }
+}
+
+@media print{
+    .wa-float{ display:none; }
+}
+
+
+/* Datos de contacto largos (correo) no deben desbordar la tarjeta */
+.contact-number{
+    overflow-wrap:anywhere;
 }
